@@ -18,7 +18,7 @@ export function DeliveryCard({
 }: UpcomingDelivery) {
   return (
     <main className="flex min-h-screen items-start justify-center bg-stone-100 px-4 py-20 sm:px-8 sm:py-24 lg:items-center">
-      <Card className="relative grid w-full max-w-[1400px] overflow-visible rounded-md border border-border bg-white py-0 shadow-none lg:grid-cols-[45%_55%]">
+      <Card className="relative grid w-full max-w-[1400px] overflow-visible rounded-md border border-border bg-white py-0 shadow-none ring-0 lg:grid-cols-[45%_55%]">
         <div className="absolute left-1/2 top-0 z-10 size-24 -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-full border-2 border-white shadow-sm lg:static lg:size-auto lg:translate-x-0 lg:translate-y-0 lg:rounded-none lg:border-0 lg:shadow-none">
           <img
             alt="A Maine Coon cat waiting beside its delivery"
@@ -49,7 +49,7 @@ export function DeliveryCard({
               See details
             </Button>
             <Button
-              className="h-14 rounded-md border-2 border-primary text-lg font-bold uppercase text-primary hover:bg-primary/5 hover:text-primary"
+              className="h-14 rounded-md border-2 border-primary bg-white text-lg font-bold uppercase text-primary hover:bg-primary/5 hover:text-primary"
               onClick={() =>
                 toast.info('Delivery editing is outside this demo’s scope.')
               }
@@ -62,7 +62,7 @@ export function DeliveryCard({
         </div>
 
         {freeGift ? (
-          <div className="absolute bottom-0 left-1/2 z-20 -translate-x-1/2 translate-y-1/2 rotate-[-5deg] border border-fuchsia-300 bg-pink-300 px-7 py-2 text-xl font-bold uppercase text-fuchsia-900 shadow-sm lg:bottom-auto lg:left-auto lg:right-[-1.5rem] lg:top-0 lg:translate-x-0 lg:-translate-y-1/2 lg:rotate-[8deg]">
+          <div className="absolute bottom-0 left-1/2 z-20 -translate-x-1/2 translate-y-1/2 rotate-[-5deg] border border-gift-border bg-accent px-7 py-2 text-xl font-bold uppercase text-accent-foreground shadow-sm lg:bottom-auto lg:left-auto lg:right-[-1.5rem] lg:top-0 lg:translate-x-0 lg:-translate-y-1/2 lg:rotate-[8deg]">
             Free gift
           </div>
         ) : null}
