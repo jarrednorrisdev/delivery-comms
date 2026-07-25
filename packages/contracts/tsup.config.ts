@@ -1,10 +1,10 @@
 import { defineConfig } from 'tsup';
 
-export default defineConfig({
-  clean: true,
+export default defineConfig((options) => ({
+  clean: !options.watch,
   dts: true,
   entry: ['src/index.ts'],
   format: ['cjs', 'esm'],
   sourcemap: true,
   target: 'node18',
-});
+}));

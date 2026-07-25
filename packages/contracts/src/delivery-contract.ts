@@ -3,6 +3,8 @@ import { z } from 'zod';
 
 const contract = initContract();
 
+export const customerIdSchema = z.string().uuid();
+
 export const invalidCustomerIdErrorSchema = z.object({
   code: z.literal('INVALID_CUSTOMER_ID'),
   message: z.string(),
@@ -32,7 +34,7 @@ export const deliveryContract = contract.router(
       method: 'GET',
       path: '/comms/your-next-delivery/:userId',
       pathParams: z.object({
-        userId: z.string().uuid(),
+        userId: customerIdSchema,
       }),
       responses: {
         200: upcomingDeliverySchema,
@@ -49,6 +51,4 @@ export const deliveryContract = contract.router(
 );
 
 export type UpcomingDelivery = z.infer<typeof upcomingDeliverySchema>;
-export type DeliveryNotFoundError = z.infer<
-  typeof deliveryNotFoundErrorSchema
->;
+export type DeliveryNotFoundError = z.infer<typeof deliveryNotFoundErrorSchema>;
