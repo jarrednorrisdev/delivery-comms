@@ -27,6 +27,7 @@ These URLs cover the main frontend states. If Vite selects a different port, rep
 | Free gift                    | <http://localhost:5173/welcome/ff535484-6880-4653-b06e-89983ecf4ed5> | Two active cats, £134 total, and a free gift      |
 | No free gift                 | <http://localhost:5173/welcome/618f4ed6-1c5b-4993-a149-f64700bf31dd> | One active cat, £69 total, and no gift label      |
 | Multiple cats without a gift | <http://localhost:5173/welcome/806a49c0-01d6-48a1-8e83-7790c8af769b> | Two active cats, £111 total, and no gift label    |
+| Three active cats            | <http://localhost:5173/welcome/ea17433d-7527-45a5-acbc-2e2f78f95c6e> | `A, B and C` name formatting and a free gift      |
 | Unknown customer             | <http://localhost:5173/welcome/00000000-0000-4000-8000-000000000000> | No upcoming delivery error state                  |
 | Malformed customer ID        | <http://localhost:5173/welcome/not-a-customer-id>                    | Invalid welcome link state without an API request |
 | Missing customer link        | <http://localhost:5173/>                                             | No delivery selected state                        |
