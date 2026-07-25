@@ -1,0 +1,8 @@
+node_modules/
+.gitnexus/
+dist/
+coverage/
+plans/
+apps/web/public/
+apps/api/README.md
+yarn.lock
