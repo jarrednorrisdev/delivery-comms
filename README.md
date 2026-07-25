@@ -70,6 +70,7 @@ yarn format:check
 - `/welcome/:userId` validates the customer ID before requesting the API.
 - Loading, malformed link, missing customer, missing upcoming delivery, and network failure states have dedicated UI.
 - The delivery actions remain enabled as shown in the supplied design. They display a toast explaining that their workflows are outside this assessment.
+- Delivery actions sit side by side at the supplied mobile viewport and stack on narrower screens so both labels retain comfortable space.
 - The free gift label is shown only when the delivery total exceeds £120.
 
 ## Technical choices

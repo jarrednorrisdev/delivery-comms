@@ -14,7 +14,7 @@ export function DeliverySkeleton() {
           <Skeleton className="mx-auto h-6 w-full lg:mx-0" />
           <Skeleton className="mx-auto h-6 w-3/4 lg:mx-0" />
           <Skeleton className="mx-auto mt-8 h-8 w-52 lg:mx-0" />
-          <div className="grid grid-cols-2 gap-4 pt-12 lg:pt-14">
+          <div className="grid gap-4 pt-12 min-[390px]:grid-cols-2 lg:pt-14">
             <Skeleton className="h-14 w-full" />
             <Skeleton className="h-14 w-full" />
           </div>

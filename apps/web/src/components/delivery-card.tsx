@@ -37,7 +37,7 @@ export function DeliveryCard({
             Total price: {priceFormatter.format(totalPrice)}
           </p>
 
-          <div className="mt-12 grid grid-cols-2 gap-4 lg:mt-20">
+          <div className="mt-12 grid gap-4 min-[390px]:grid-cols-2 lg:mt-20">
             <Button
               className="h-14 rounded-md text-lg font-bold uppercase"
               onClick={() =>
