@@ -35,6 +35,15 @@ function DeliveryQuery({ userId }: { userId: string }) {
   }
 
   if (delivery.isError) {
+    if ('status' in delivery.error && delivery.error.status === 404) {
+      return (
+        <DeliveryEmptyState
+          description={delivery.error.body.message}
+          title="No upcoming delivery"
+        />
+      );
+    }
+
     return (
       <DeliveryEmptyState
         description="We could not reach the delivery service. Please try again."
@@ -46,15 +55,6 @@ function DeliveryQuery({ userId }: { userId: string }) {
 
   if (delivery.data.status === 200) {
     return <DeliveryCard {...delivery.data.body} />;
-  }
-
-  if (delivery.data.status === 404) {
-    return (
-      <DeliveryEmptyState
-        description={delivery.data.body.message}
-        title="No upcoming delivery"
-      />
-    );
   }
 
   return (

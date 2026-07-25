@@ -2,7 +2,6 @@ import type { UpcomingDelivery } from '@delivery-comms/contracts';
 import { toast } from 'sonner';
 
 import { Button } from '@/components/ui/button';
-import { Card } from '@/components/ui/card';
 
 const priceFormatter = new Intl.NumberFormat('en-GB', {
   currency: 'GBP',
@@ -18,7 +17,7 @@ export function DeliveryCard({
 }: UpcomingDelivery) {
   return (
     <main className="flex min-h-screen items-start justify-center bg-stone-100 px-4 py-20 sm:px-8 sm:py-24 lg:items-center">
-      <Card className="relative grid w-full max-w-[1400px] gap-0 overflow-visible rounded-md border border-border bg-white py-0 shadow-none ring-0 lg:grid-cols-[45%_55%]">
+      <article className="relative grid w-full max-w-[1400px] overflow-visible rounded-md border border-border bg-white lg:grid-cols-[45%_55%]">
         <div className="absolute left-1/2 top-0 z-10 size-24 -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-full border border-border shadow-sm lg:static lg:-my-px lg:-ml-px lg:size-auto lg:translate-x-0 lg:translate-y-0 lg:rounded-[4px] lg:shadow-none">
           <img
             alt="A Maine Coon cat waiting beside its delivery"
@@ -38,7 +37,7 @@ export function DeliveryCard({
             Total price: {priceFormatter.format(totalPrice)}
           </p>
 
-          <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:mt-20">
+          <div className="mt-12 grid grid-cols-2 gap-4 lg:mt-20">
             <Button
               className="h-14 rounded-md text-lg font-bold uppercase"
               onClick={() =>
@@ -49,16 +48,12 @@ export function DeliveryCard({
               See details
             </Button>
             <Button
-              className="h-14 rounded-md border-2 text-lg font-bold uppercase text-primary hover:text-primary"
+              className="h-14 rounded-md border-2 text-lg font-bold uppercase"
               onClick={() =>
                 toast.info('Delivery editing is outside this demo’s scope.')
               }
               size="lg"
-              style={{
-                backgroundColor: 'var(--card)',
-                borderColor: 'var(--primary)',
-              }}
-              variant="outline"
+              variant="primaryOutline"
             >
               Edit delivery
             </Button>
@@ -70,7 +65,7 @@ export function DeliveryCard({
             Free gift
           </div>
         ) : null}
-      </Card>
+      </article>
     </main>
   );
 }

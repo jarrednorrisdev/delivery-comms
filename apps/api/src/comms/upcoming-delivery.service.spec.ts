@@ -64,24 +64,24 @@ describe('upcoming delivery rules', () => {
     expect(formatCatNames(cats)).toBe(expected);
   });
 
-  it('maps every pouch size to its price in pence', () => {
-    const cats = (
-      [
-        ['A', 5550],
-        ['B', 5950],
-        ['C', 6275],
-        ['D', 6600],
-        ['E', 6900],
-        ['F', 7125],
-      ] as const
-    ).map(([pouchSize]) => ({
-      breed: 'Mixed',
-      name: pouchSize,
-      pouchSize,
-      subscriptionActive: true,
-    }));
+  it.each([
+    ['A', 5550],
+    ['B', 5950],
+    ['C', 6275],
+    ['D', 6600],
+    ['E', 6900],
+    ['F', 7125],
+  ] as const)('maps pouch size %s to %i pence', (pouchSize, expectedPrice) => {
+    const cats = [
+      {
+        breed: 'Mixed',
+        name: pouchSize,
+        pouchSize,
+        subscriptionActive: true,
+      },
+    ];
 
-    expect(calculateDeliveryTotalInPence(cats)).toBe(38400);
+    expect(calculateDeliveryTotalInPence(cats)).toBe(expectedPrice);
   });
 
   it('requires the delivery total to exceed the gift threshold', () => {

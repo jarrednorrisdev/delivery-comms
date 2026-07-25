@@ -36,7 +36,7 @@ To exercise the recoverable network error state, stop the API process while leav
 
 The API runs at <http://localhost:3000>. Its interactive Scalar reference is available at <http://localhost:3000/docs>, with the OpenAPI document at <http://localhost:3000/openapi.json>.
 
-The frontend development server proxies `/comms` to the local API. Set `VITE_API_URL` when the API is hosted at a different origin.
+The frontend development server proxies `/comms` to the local API. When hosting the applications on different origins, set `VITE_API_URL` to the API origin and set the API's `CORS_ORIGIN` to the frontend origin. `CORS_ORIGIN` accepts a comma-separated allowlist.
 
 ## Workspace structure
 
@@ -76,7 +76,7 @@ yarn format:check
 
 Yarn Classic workspaces provide the small monorepo with shared scripts and dependencies without adding a task runner. Vite and React are sufficient because the requested frontend is an SPA and does not require server rendering.
 
-The project deliberately targets Node 18 compatible versions. With a newer runtime baseline, oRPC would be worth reconsidering for its current integrations. TanStack Start could also be considered for a product that benefits from server functions or rendering, but it would add unnecessary server architecture here.
+The project deliberately targets Node 18 compatible versions, including transitive build dependencies verified by a frozen install. With a newer runtime baseline, oRPC would be worth reconsidering for its current integrations. TanStack Start could also be considered for a product that benefits from server functions or rendering, but it would add unnecessary server architecture here.
 
 The frontend uses shadcn components built on Base UI, Tailwind CSS, and a small KatKin-inspired theme. Tests focus on pricing and personalisation rules, API boundaries, frontend state handling, and the enabled action behaviour.
 
@@ -91,3 +91,7 @@ The frontend uses shadcn components built on Base UI, Tailwind CSS, and a small 
 ## Image source
 
 The generic cat delivery image was created with OpenAI image generation for this implementation. Its landscape source ratio is close to the supplied desktop design, while the centred subject also supports the circular mobile crop.
+
+## Assessment feedback
+
+The exercise gives a useful balance of backend rules, frontend communication, and product judgement while leaving implementation choices open. Supplying the design tokens and example states alongside the mockups would make the intended visual and edge-case coverage clearer without prescribing the solution.
