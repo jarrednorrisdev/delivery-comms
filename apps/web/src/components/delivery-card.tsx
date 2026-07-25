@@ -17,8 +17,8 @@ export function DeliveryCard({
   totalPrice,
 }: UpcomingDelivery) {
   return (
-    <main className="flex min-h-screen items-start justify-center bg-stone-100 px-4 py-20 sm:px-8 sm:py-24 lg:items-center lg:pr-24">
-      <Card className="relative grid w-full max-w-[1400px] overflow-visible rounded-md border border-border bg-white py-0 shadow-none ring-0 lg:grid-cols-[45%_55%]">
+    <main className="flex min-h-screen items-start justify-center bg-stone-100 px-4 py-20 sm:px-8 sm:py-24 lg:items-center">
+      <Card className="relative grid w-full max-w-[1400px] gap-0 overflow-visible rounded-md border border-border bg-white py-0 shadow-none ring-0 lg:grid-cols-[45%_55%]">
         <div className="absolute left-1/2 top-0 z-10 size-24 -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-full border border-border shadow-sm lg:static lg:-my-px lg:-ml-px lg:size-auto lg:translate-x-0 lg:translate-y-0 lg:rounded-[4px] lg:shadow-none">
           <img
             alt="A Maine Coon cat waiting beside its delivery"
