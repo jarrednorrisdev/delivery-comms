@@ -1,0 +1,26 @@
+{
+  "name": "delivery-comms",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "yarn@1.22.22",
+  "engines": {
+    "node": ">=18"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "yarn workspace @delivery-comms/contracts build && yarn workspace @delivery-comms/api build && yarn workspace @delivery-comms/web build",
+    "dev": "yarn workspace @delivery-comms/contracts build && concurrently -k -n contracts,api,web -c yellow,green,cyan \"yarn workspace @delivery-comms/contracts dev\" \"yarn workspace @delivery-comms/api start:dev\" \"yarn workspace @delivery-comms/web dev\"",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "yarn workspace @delivery-comms/contracts lint && yarn workspace @delivery-comms/api lint && yarn workspace @delivery-comms/web lint",
+    "test": "yarn workspace @delivery-comms/contracts test && yarn workspace @delivery-comms/api test --runInBand && yarn workspace @delivery-comms/web test --run",
+    "typecheck": "yarn workspace @delivery-comms/contracts typecheck && yarn workspace @delivery-comms/api typecheck && yarn workspace @delivery-comms/web typecheck"
+  },
+  "devDependencies": {
+    "concurrently": "8.2.2",
+    "prettier": "3.6.2"
+  }
+}
