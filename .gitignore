@@ -24,4 +24,5 @@ yarn-error.log
 # Local agent files
 .claude/
 AGENTS.md
+CONTEXT.md
 plans/

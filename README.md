@@ -79,7 +79,7 @@ Yarn Classic workspaces provide the small monorepo with shared scripts and depen
 
 The project deliberately targets Node 18 compatible versions, including transitive build dependencies verified by a frozen install. With a newer runtime baseline, oRPC would be worth reconsidering for its current integrations. TanStack Start could also be considered for a product that benefits from server functions or rendering, but it would add unnecessary server architecture here.
 
-The frontend uses shadcn components built on Base UI, Tailwind CSS, and a small KatKin-inspired theme. Tests focus on pricing and personalisation rules, API boundaries, frontend state handling, and the enabled action behaviour.
+The frontend uses shadcn components built on Base UI, Tailwind CSS, and a small theme inspired by the supplied design. Tests focus on pricing and personalisation rules, API boundaries, frontend state handling, and the enabled action behaviour.
 
 ## Further production work
 
