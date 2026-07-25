@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build and test output
+dist/
+coverage/
+*.tsbuildinfo
+.eslintcache
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+yarn-error.log
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+
+# Local agent files
+.claude/
+AGENTS.md
+plans/

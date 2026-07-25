@@ -1,0 +1,3 @@
+# Use a contract-first HTTP boundary
+
+Use a shared `ts-rest` and Zod contract as the source of truth for the NestJS API, React Query client, and generated OpenAPI document. This adds a small shared package but prevents the request, response, and error types from drifting between applications while retaining compatibility with the supplied NestJS 10 skeleton and Node 18. oRPC was rejected because its current Nest integration requires newer runtime and framework versions. TanStack Start also requires a newer runtime, and its server-side rendering and full-stack execution model would add unnecessary architecture when the assessment only requires a React frontend and can be satisfied cleanly by an SPA.
