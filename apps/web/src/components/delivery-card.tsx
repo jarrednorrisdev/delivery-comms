@@ -49,11 +49,15 @@ export function DeliveryCard({
               See details
             </Button>
             <Button
-              className="h-14 rounded-md border-2 border-primary bg-white text-lg font-bold uppercase text-primary hover:bg-primary/5 hover:text-primary"
+              className="h-14 rounded-md border-2 text-lg font-bold uppercase text-primary hover:text-primary"
               onClick={() =>
                 toast.info('Delivery editing is outside this demo’s scope.')
               }
               size="lg"
+              style={{
+                backgroundColor: 'var(--card)',
+                borderColor: 'var(--primary)',
+              }}
               variant="outline"
             >
               Edit delivery
@@ -62,7 +66,7 @@ export function DeliveryCard({
         </div>
 
         {freeGift ? (
-          <div className="absolute bottom-0 left-1/2 z-20 -translate-x-1/2 translate-y-1/2 rotate-[-5deg] border border-gift-border bg-accent px-7 py-2 text-xl font-bold uppercase text-accent-foreground shadow-sm lg:bottom-auto lg:left-auto lg:right-[-1.5rem] lg:top-0 lg:translate-x-0 lg:-translate-y-1/2 lg:rotate-[8deg]">
+          <div className="absolute bottom-0 left-1/2 z-20 -translate-x-1/2 translate-y-1/2 rotate-[-5deg] border border-gift-border bg-accent px-7 py-2 text-2xl font-[700] uppercase text-accent-foreground shadow-sm lg:bottom-auto lg:left-auto lg:right-[-1.5rem] lg:top-0 lg:translate-x-0 lg:-translate-y-1/2 lg:rotate-[8deg]">
             Free gift
           </div>
         ) : null}
