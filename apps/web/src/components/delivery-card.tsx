@@ -23,7 +23,7 @@ export function DeliveryCard({
           <img
             alt="A Maine Coon cat waiting beside its delivery"
             className="h-full w-full object-cover lg:min-h-[450px]"
-            src="/cat-delivery.jpg"
+            src="/cat-delivery-landscape.jpg"
           />
         </div>
 

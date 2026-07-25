@@ -88,6 +88,6 @@ The frontend uses shadcn components built on Base UI, Tailwind CSS, and a small 
 - Add visual regression and end-to-end coverage for supported browsers.
 - Connect the delivery actions to their product workflows.
 
-## Image attribution
+## Image source
 
-The cat photograph is [Maine Coon Cat by Björn Hasslevall](https://commons.wikimedia.org/wiki/File:Maine_Coon_Cat.jpg), used under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+The generic cat delivery image was created with OpenAI image generation for this implementation. Its landscape source ratio is close to the supplied desktop design, while the centred subject also supports the circular mobile crop.
